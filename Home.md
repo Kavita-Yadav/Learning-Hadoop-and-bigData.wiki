@@ -1,7 +1,9 @@
 Welcome to the Learning-Hadoop-and-bigData wiki!
 
 ##################################
+
 **Overview and History of Hadoop**
+
 ##################################
 
 **What is Hadoop?**
