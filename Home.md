@@ -1,6 +1,8 @@
 Welcome to the Learning-Hadoop-and-bigData wiki!
 
+##################################
 **Overview and History of Hadoop**
+##################################
 
 **What is Hadoop?**
 " An open source software platform for distributed storage and distributed processing of very large data sets on computer clusters built from commodity hardware"
@@ -20,7 +22,7 @@ Data is just too big these days(terabyte per day). So one PC is not going to cut
 
 **Hadoop Ecosystem**
 
-1. Core Hadoop Ecosystem:
+_1. Core Hadoop Ecosystem:_
 - Apache Ambari: give view of everything that runnning on our cluster(basically UI).
 - Pig: It is best suitable for them who don't know programming language but familiar with scripting language. In Pig, high level API allow to write simple script. It will give result just by query instead of writing a big JAVA/PYTHON code.
 - Hive: It is more like SQL database.
@@ -38,13 +40,13 @@ Data is just too big these days(terabyte per day). So one PC is not going to cut
 - Flume: Listen web logs on large scale in real time.
 - Kafka: Collect data from different cluster and broadcast them into Hadoop cluster.
 
-2. External Data Storage:
+_2. External Data Storage:_
 used for import and store data.
 - MySQL 
 - Cassandra
 - mangoDB
 
-3. Query Engines:
+_3. Query Engines:_
 - Apache Drill: Allow to write NoSQL queries. Work with HBase, mangoDB, etc.
 - Hue: Work with cloudera
 - Apache Phonex: Work with queries(UI).
